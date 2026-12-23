@@ -1,28 +1,56 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="MezBedger — Build. Test. Automate." width="100%"/>
+<img src="assets/banner.svg" alt="MezBedger — Systems Analyst" width="100%"/>
 
 </div>
 
 ### Привет, я Денис 👋
 
-IT-специалист. Работаю на стыке **тестирования, автоматизации и разработки**. Создаю инструменты, которые сокращают рутинную работу, помогают проверять системы и связывают разные сервисы.
+**Системный аналитик** с практическими навыками тестирования, автоматизации и AI-assisted development (vibe coding).
 
-- 🧪 **QA** — тестирование приложений, проверка API, тестовые данные.
-- ⚡ **Automation** — браузерные расширения, автоматизация рабочих процессов.
-- 📱 **Development** — мобильные приложения и практичные утилиты.
+Работаю с требованиями, бизнес-логикой, интеграциями и данными. Помогаю понять, **что должна делать система, как она должна взаимодействовать с другими сервисами и как проверить результат**.
+
+## 🎯 Ключевые компетенции
+
+| Направление | Что делаю |
+| :--- | :--- |
+| **Системный анализ** | Анализ функциональных требований, выявление противоречий, описание бизнес-логики и сценариев, постановка задач, критерии приёмки |
+| **Интеграции и данные** | Анализ REST/SOAP API, структуры данных, взаимодействий сервисов; SQL-запросы и проверка данных в PostgreSQL |
+| **QA и тестирование** | Функциональное, интеграционное и регрессионное тестирование, тест-кейсы, чек-листы, проверка API, анализ дефектов |
+| **Автоматизация** | Автоматизация рутинных операций, интеграция сервисов, браузерные расширения и вспомогательные инструменты |
+| **Vibe coding / AI-assisted development** | Быстрое прототипирование и реализация собственных инструментов с помощью ИИ, проверка и доработка результата |
 
 ## 🛠️ Технологии и инструменты
 
+**Анализ и данные**
+
 <p>
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-152238?style=for-the-badge"/>
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-152238?style=for-the-badge&amp;logo=postgresql&amp;logoColor=FF971C"/>
+  <img alt="REST API" src="https://img.shields.io/badge/REST_API-152238?style=for-the-badge"/>
+  <img alt="SOAP" src="https://img.shields.io/badge/SOAP-152238?style=for-the-badge"/>
+  <img alt="DBeaver" src="https://img.shields.io/badge/DBeaver-152238?style=for-the-badge&amp;logo=dbeaver&amp;logoColor=FF971C"/>
+</p>
+
+**Тестирование и управление задачами**
+
+<p>
+  <img alt="Postman" src="https://img.shields.io/badge/Postman-152238?style=for-the-badge&amp;logo=postman&amp;logoColor=FF971C"/>
+  <img alt="SoapUI" src="https://img.shields.io/badge/SoapUI-152238?style=for-the-badge"/>
+  <img alt="Fiddler" src="https://img.shields.io/badge/Fiddler-152238?style=for-the-badge"/>
+  <img alt="Jira" src="https://img.shields.io/badge/Jira-152238?style=for-the-badge&amp;logo=jira&amp;logoColor=FF971C"/>
+  <img alt="Redmine" src="https://img.shields.io/badge/Redmine-152238?style=for-the-badge&amp;logo=redmine&amp;logoColor=FF971C"/>
+</p>
+
+**Автоматизация и AI-разработка**
+
+<p>
+  <img alt="Git" src="https://img.shields.io/badge/Git-152238?style=for-the-badge&amp;logo=git&amp;logoColor=FF971C"/>
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-152238?style=for-the-badge&amp;logo=javascript&amp;logoColor=FF971C"/>
+  <img alt="Chrome Extensions" src="https://img.shields.io/badge/Chrome_Extensions-152238?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=FF971C"/>
   <img alt="Flutter" src="https://img.shields.io/badge/Flutter-152238?style=for-the-badge&amp;logo=flutter&amp;logoColor=FF971C"/>
   <img alt="Dart" src="https://img.shields.io/badge/Dart-152238?style=for-the-badge&amp;logo=dart&amp;logoColor=FF971C"/>
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-152238?style=for-the-badge&amp;logo=postgresql&amp;logoColor=FF971C"/>
-  <img alt="Git" src="https://img.shields.io/badge/Git-152238?style=for-the-badge&amp;logo=git&amp;logoColor=FF971C"/>
-  <img alt="Postman" src="https://img.shields.io/badge/Postman-152238?style=for-the-badge&amp;logo=postman&amp;logoColor=FF971C"/>
-  <img alt="Jira" src="https://img.shields.io/badge/Jira-152238?style=for-the-badge&amp;logo=jira&amp;logoColor=FF971C"/>
-  <img alt="Chrome Extensions" src="https://img.shields.io/badge/Chrome_Extensions-152238?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=FF971C"/>
+  <img alt="AI-assisted coding" src="https://img.shields.io/badge/AI-assisted_coding-152238?style=for-the-badge"/>
 </p>
 
 ## 🚀 Мои проекты
@@ -44,6 +72,6 @@ IT-специалист. Работаю на стыке **тестировани
 
 <div align="center">
 
-**Good code. Good coffee. Fewer repetitive tasks.** ☕🦡
+**Clear requirements. Reliable systems. Good coffee.** ☕🦡
 
 </div>
