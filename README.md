@@ -10,6 +10,11 @@
 
 Работаю с требованиями, бизнес-логикой, интеграциями и данными. Помогаю понять, **что должна делать система, как она должна взаимодействовать с другими сервисами и как проверить результат**.
 
+## 🧭 Основные направления
+
+- **Автоматизированные системы / Automated Systems** — системный анализ, проектирование взаимодействий, автоматизация процессов и проверка работоспособности систем.
+- **Информационные технологии в области медицины / Healthcare IT** — анализ медицинских информационных систем, клинических и административных процессов, межсистемных интеграций и данных, тестирование функциональности.
+
 ## 🎯 Ключевые компетенции
 
 | Направление | Что делаю |
@@ -50,7 +55,7 @@
   <img alt="Chrome Extensions" src="https://img.shields.io/badge/Chrome_Extensions-152238?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=FF971C"/>
   <img alt="Flutter" src="https://img.shields.io/badge/Flutter-152238?style=for-the-badge&amp;logo=flutter&amp;logoColor=FF971C"/>
   <img alt="Dart" src="https://img.shields.io/badge/Dart-152238?style=for-the-badge&amp;logo=dart&amp;logoColor=FF971C"/>
-  <img alt="AI-assisted coding" src="https://img.shields.io/badge/AI-assisted_coding-152238?style=for-the-badge"/>
+  <img alt="AI-assisted coding" src="https://img.shields.io/badge/AI--assisted_coding-152238?style=for-the-badge"/>
 </p>
 
 ## 🚀 Мои проекты
