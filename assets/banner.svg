@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="270" viewBox="0 0 1100 270" role="img" aria-labelledby="title desc">
+<title id="title">MezBedger — build. test. automate.</title>
+<desc id="desc">Dark navy and orange developer profile banner, with terminal-style test automation commands.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#08111f"/><stop offset="1" stop-color="#172a44"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#ff6a00"/><stop offset="1" stop-color="#ffb24c"/></linearGradient>
+  <pattern id="grid" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M35 0H0V35" fill="none" stroke="#7195bf" stroke-opacity=".10"/></pattern>
+</defs>
+<rect x="1" y="1" width="1098" height="268" rx="18" fill="url(#bg)" stroke="#34445d" stroke-width="2"/>
+<rect x="1" y="1" width="1098" height="268" rx="18" fill="url(#grid)"/>
+<path d="M2 32V18Q2 2 18 2H1082Q1098 2 1098 18V32" fill="#121d2e"/>
+<circle cx="23" cy="17" r="4" fill="#ff7140"/><circle cx="39" cy="17" r="4" fill="#eea738"/><circle cx="55" cy="17" r="4" fill="#5ed59a"/>
+<text x="74" y="21" fill="#bac8d9" font-family="ui-monospace,Consolas,monospace" font-size="12">~/denismez</text>
+<rect x="36" y="54" width="5" height="169" rx="2.5" fill="url(#accent)"/>
+<text x="59" y="82" fill="#ff9a43" font-family="ui-monospace,Consolas,monospace" font-size="16" font-weight="700" letter-spacing="3">HELLO, WORLD</text>
+<text x="56" y="144" fill="#f3f6fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="66" font-weight="800" letter-spacing="-2">Mez<tspan fill="#ff8124">Bedger</tspan></text>
+<text x="59" y="181" fill="#d4dfed" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="600">Build. Test. Automate.</text>
+<text x="59" y="216" fill="#91a4bd" font-family="ui-monospace,Consolas,monospace" font-size="15">QA  /  Developer tools  /  Mobile apps</text>
+<rect x="721" y="52" width="342" height="176" rx="13" fill="#07101d" stroke="#43546d"/>
+<rect x="721" y="52" width="342" height="36" rx="13" fill="#18263a"/>
+<path d="M721 76V88H1063V76" fill="#18263a"/>
+<text x="741" y="75" fill="#9caec6" font-family="ui-monospace,Consolas,monospace" font-size="12">automation.sh</text>
+<g font-family="ui-monospace,Consolas,monospace" font-size="17">
+ <text x="741" y="113" fill="#ff9152">$<tspan fill="#e1e9f4"> build tools</tspan></text>
+ <text x="741" y="143" fill="#ff9152">$<tspan fill="#e1e9f4"> test workflows</tspan></text>
+ <text x="741" y="173" fill="#ff9152">$<tspan fill="#e1e9f4"> automate routine</tspan></text>
+ <text x="741" y="203" fill="#65dba0">✓<tspan fill="#d4e5e9"> ready for next task</tspan></text>
+</g>
+<rect x="30" y="250" width="1040" height="3" rx="1.5" fill="url(#accent)"/>
+</svg>
