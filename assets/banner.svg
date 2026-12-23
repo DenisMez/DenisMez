@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="270" viewBox="0 0 1100 270" role="img" aria-labelledby="title desc">
 <title id="title">MezBedger — systems analyst</title>
-<desc id="desc">Dark navy and orange systems analysis profile banner, with a requirements-to-automation workflow.</desc>
+<desc id="desc">Systems analyst specializing in automated systems and healthcare IT.</desc>
 <defs>
   <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#08111f"/><stop offset="1" stop-color="#172a44"/></linearGradient>
   <linearGradient id="accent"><stop stop-color="#ff6a00"/><stop offset="1" stop-color="#ffb24c"/></linearGradient>
@@ -15,7 +15,7 @@
 <text x="59" y="82" fill="#ff9a43" font-family="ui-monospace,Consolas,monospace" font-size="16" font-weight="700" letter-spacing="3">SYSTEMS ANALYST</text>
 <text x="56" y="144" fill="#f3f6fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="66" font-weight="800" letter-spacing="-2">Mez<tspan fill="#ff8124">Bedger</tspan></text>
 <text x="59" y="181" fill="#d4dfed" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="600">Analyze. Design. Validate. Automate.</text>
-<text x="59" y="216" fill="#91a4bd" font-family="ui-monospace,Consolas,monospace" font-size="15">Systems analysis  /  QA  /  Automation  /  AI coding</text>
+<text x="59" y="216" fill="#91a4bd" font-family="ui-monospace,Consolas,monospace" font-size="15">Automated Systems  /  Healthcare IT</text>
 <rect x="721" y="52" width="342" height="176" rx="13" fill="#07101d" stroke="#43546d"/>
 <rect x="721" y="52" width="342" height="36" rx="13" fill="#18263a"/>
 <path d="M721 76V88H1063V76" fill="#18263a"/>
