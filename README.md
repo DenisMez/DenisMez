@@ -4,30 +4,30 @@
 
 </div>
 
-### Привет, я Денис 👋
+### Hi, I'm Denis 👋
 
-**Системный аналитик** с практическими навыками тестирования, автоматизации и AI-assisted development (vibe coding).
+**Systems Analyst** with hands-on skills in software testing, automation, and AI-assisted development (vibe coding).
 
-Работаю с требованиями, бизнес-логикой, интеграциями и данными. Помогаю понять, **что должна делать система, как она должна взаимодействовать с другими сервисами и как проверить результат**.
+I work with requirements, business logic, integrations, and data. I help define **what a system should do, how it should interact with other services, and how to validate the results**.
 
-## 🧭 Основные направления
+## 🧭 Areas of Focus
 
-- **Автоматизированные системы / Automated Systems** — системный анализ, проектирование взаимодействий, автоматизация процессов и проверка работоспособности систем.
-- **Информационные технологии в области медицины / Healthcare IT** — анализ медицинских информационных систем, клинических и административных процессов, межсистемных интеграций и данных, тестирование функциональности.
+- **Automated Systems** — systems analysis, integration design, process automation, and system validation.
+- **Healthcare IT** — analysis of healthcare information systems, clinical and administrative workflows, system integrations and data, and functional testing.
 
-## 🎯 Ключевые компетенции
+## 🎯 Core Competencies
 
-| Направление | Что делаю |
+| Area | What I Do |
 | :--- | :--- |
-| **Системный анализ** | Анализ функциональных требований, выявление противоречий, описание бизнес-логики и сценариев, постановка задач, критерии приёмки |
-| **Интеграции и данные** | Анализ REST/SOAP API, структуры данных, взаимодействий сервисов; SQL-запросы и проверка данных в PostgreSQL |
-| **QA и тестирование** | Функциональное, интеграционное и регрессионное тестирование, тест-кейсы, чек-листы, проверка API, анализ дефектов |
-| **Автоматизация** | Автоматизация рутинных операций, интеграция сервисов, браузерные расширения и вспомогательные инструменты |
-| **Vibe coding / AI-assisted development** | Быстрое прототипирование и реализация собственных инструментов с помощью ИИ, проверка и доработка результата |
+| **Systems Analysis** | Functional requirements analysis, identifying inconsistencies, documenting business logic and scenarios, defining tasks and acceptance criteria |
+| **Integrations & Data** | REST and SOAP API analysis, data structures, service interactions, SQL queries, and data validation in PostgreSQL |
+| **QA & Testing** | Functional, integration, and regression testing, test cases, checklists, API testing, and defect analysis |
+| **Automation** | Automating repetitive tasks, integrating services, and building browser extensions and productivity tools |
+| **Vibe Coding / AI-Assisted Development** | Rapid prototyping and building custom tools with AI, followed by validation and refinement |
 
-## 🛠️ Технологии и инструменты
+## 🛠️ Technologies & Tools
 
-**Анализ и данные**
+**Analysis & Data**
 
 <p>
   <img alt="SQL" src="https://img.shields.io/badge/SQL-152238?style=for-the-badge"/>
@@ -37,7 +37,7 @@
   <img alt="DBeaver" src="https://img.shields.io/badge/DBeaver-152238?style=for-the-badge&amp;logo=dbeaver&amp;logoColor=FF971C"/>
 </p>
 
-**Тестирование и управление задачами**
+**Testing & Task Management**
 
 <p>
   <img alt="Postman" src="https://img.shields.io/badge/Postman-152238?style=for-the-badge&amp;logo=postman&amp;logoColor=FF971C"/>
@@ -47,28 +47,27 @@
   <img alt="Redmine" src="https://img.shields.io/badge/Redmine-152238?style=for-the-badge&amp;logo=redmine&amp;logoColor=FF971C"/>
 </p>
 
-**Автоматизация и AI-разработка**
+**Automation & AI-Assisted Development**
 
 <p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-152238?style=for-the-badge&amp;logo=python&amp;logoColor=FF971C"/>
   <img alt="Git" src="https://img.shields.io/badge/Git-152238?style=for-the-badge&amp;logo=git&amp;logoColor=FF971C"/>
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-152238?style=for-the-badge&amp;logo=javascript&amp;logoColor=FF971C"/>
   <img alt="Chrome Extensions" src="https://img.shields.io/badge/Chrome_Extensions-152238?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=FF971C"/>
-  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-152238?style=for-the-badge&amp;logo=flutter&amp;logoColor=FF971C"/>
-  <img alt="Dart" src="https://img.shields.io/badge/Dart-152238?style=for-the-badge&amp;logo=dart&amp;logoColor=FF971C"/>
   <img alt="AI-assisted coding" src="https://img.shields.io/badge/AI--assisted_coding-152238?style=for-the-badge"/>
 </p>
 
-## 🚀 Мои проекты
+## 🚀 My Projects
 
-| Проект | Что делает | Стек |
+| Project | Description | Technology / Platform |
 | :--- | :--- | :--- |
-| [**Jira-transfer**](https://github.com/DenisMez/Jira-transfer) | Перенос задач между Jira и Redmine | `JavaScript` · `Chrome` |
-| [**AutoTest**](https://github.com/DenisMez/AutoTest) | Автоматическое создание чек-листов и отчётов в Word | `JavaScript` · `API` |
-| [**ActualService**](https://github.com/DenisMez/ActualService) | Сверка и актуализация версий сервисов | `JavaScript` · `Jira` |
-| [**PacientInfoGenerate**](https://github.com/DenisMez/PacientInfoGenerate) | Генерация синтетических тестовых данных локально | `JavaScript` · `Chrome` |
-| [**PressC / Sportik**](https://github.com/DenisMez/Sportik) | Мобильный дневник тренировок и физической активности | `Flutter` · `Dart` |
+| [**Jira-transfer**](https://github.com/DenisMez/Jira-transfer) | Transfer tasks between Jira and Redmine | `JavaScript` · `Chrome` |
+| [**AutoTest**](https://github.com/DenisMez/AutoTest) | Automated generation of checklists and Word reports | `JavaScript` · `API` |
+| [**ActualService**](https://github.com/DenisMez/ActualService) | Compare and update service version information | `JavaScript` · `Jira` |
+| [**PacientInfoGenerate**](https://github.com/DenisMez/PacientInfoGenerate) | Generate synthetic test data locally | `JavaScript` · `Chrome` |
+| [**PressC / Sportik**](https://github.com/DenisMez/Sportik) | Mobile workout and physical activity tracker | Mobile app |
 
-## 📊 Активность
+## 📊 Activity
 
 [![Repositories](https://img.shields.io/badge/Repositories-FF7B22?style=for-the-badge&amp;logo=github&amp;logoColor=white)](https://github.com/DenisMez?tab=repositories)
 [![Contributions](https://img.shields.io/badge/Contributions-152238?style=for-the-badge&amp;logo=github&amp;logoColor=white)](https://github.com/DenisMez#js-contribution-activity-description)
